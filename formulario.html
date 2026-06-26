@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Odontología</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <header>
+            <h1>Contacto</h1>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="universidades.html">Universidades</a>
+                <a href="especialidades.html">Especialidades</a>
+                <a href="formulario.html">Contacto</a>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Formulario de Interés Universitario</h2>
+
+                <form id="my-form" method="POST" action="https://script.google.com/macros/s/AKfycbydrRUdauws9pQgnuz6xwXbrLaWCeDASB5cQOQ3r7P0602Q-dcfPLGkqrBw5plFzIII/exec" target="resultado">
+                    
+                    <label for="nombre">Nombre:</label><br>
+                    <input type="text" id="nombre" name="Name" required><br><br>
+
+                    <label for="correo">Correo electrónico:</label><br>
+                    <input type="email" id="correo" name="Email" required><br><br>
+
+                    <label for="carrera">Carrera de interés:</label><br>
+                    <select id="carrera" name="carrera">
+                        <option>Odontología</option>
+                        <option>Medicina</option>
+                        <option>Psicología</option>
+                        <option>Ingeniería</option>
+                        <option>Arquitectura</option>
+                    </select><br><br>
+
+                    <label>Modalidad preferida:</label><br>
+                    <input type="radio" name="modalidad" value="Presencial"> Presencial<br>
+                    <input type="radio" name="modalidad" value="En línea"> En línea<br>
+                    <input type="radio" name="modalidad" value="Híbrida"> Híbrida<br><br>
+
+                    <label>¿Qué aspectos te interesan?</label><br>
+                    <input type="checkbox" name="interes" value="Costo"> Costos<br>
+                    <input type="checkbox" name="interes" value="Becas"> Becas<br>
+                    <input type="checkbox" name="interes" value="Plan"> Plan de estudios<br>
+                    <input type="checkbox" name="interes" value="Campo"> Campo laboral<br><br>
+
+                    <label for="comentarios">Comentarios:</label><br>
+                    <textarea id="comentarios" name="Comentario" rows="4"></textarea><br><br>
+
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Limpiar">
+                </form>
+            </section>
+        </main>
+
+        <iframe name="resultado" style="display:none;"></iframe>
+
+        <footer>
+            <p>Oferta académica en La Odontología</p>
+        </footer>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
